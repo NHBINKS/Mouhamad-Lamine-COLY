@@ -1,0 +1,57 @@
+
+:root {
+    --violet: #6f42c1;
+    --noir: #000000;
+    --gris: #f5f5f5;
+}
+
+
+body {
+    background-color: var(--gris);
+    font-family: Arial, sans-serif;
+}
+
+
+.navbar-custom {
+    background-color: var(--violet);
+}
+
+.navbar-custom .nav-link,
+.navbar-custom .navbar-brand {
+    color: #fff;
+    font-weight: bold;
+}
+
+.navbar-custom .nav-link:hover {
+    color: var(--gris);
+}
+
+
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+
+.btn-primary {
+    background-color: var(--violet);
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #5936a1; /* violet plus foncé */
+}
+
+footer {
+    background-color: var(--noir);
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+.bg-violet {
+    background-color: var(--violet) !important;
+}
+
+.text-violet {
+    color: var(--violet) !important;
+}
